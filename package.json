@@ -19,7 +19,7 @@
 		"@commitlint/cli": "^19.0.0",
 		"@commitlint/config-conventional": "^19.0.0",
 		"@tauri-apps/cli": "^2",
-		"@vitest/coverage-v8": "^2.1.9",
+		"@vitest/coverage-v8": "^5.1.2",
 		"eslint": "^8.57.0",
 		"husky": "^9.0.0",
 		"jsdom": "^28.1.0",
