@@ -48,7 +48,7 @@ const createButton = (mode) => ({
 	addEventListener: vi.fn()
 });
 
-global.document = {
+vi.stubGlobal('document', {
 	getElementById: vi.fn((id) => mockElement(id)),
 	querySelectorAll: vi.fn((selector) => {
 		if (selector === '.ctrl-btn') {
@@ -87,8 +87,8 @@ global.document = {
 		querySelector: vi.fn(() => null),
 		querySelectorAll: vi.fn(() => [])
 	}))
-};
+});
 
-global.window = {
+vi.stubGlobal('window', {
 	__TAURI__: undefined
-};
+});
