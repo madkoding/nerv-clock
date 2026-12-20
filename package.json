@@ -16,7 +16,7 @@
 	"author": "NERV",
 	"license": "MIT",
 	"devDependencies": {
-		"@commitlint/cli": "^21.2.3",
+		"@commitlint/cli": "^21.3.0",
 		"@commitlint/config-conventional": "^19.0.0",
 		"@eslint/js": "^10.0.1",
 		"@tauri-apps/cli": "^2",
